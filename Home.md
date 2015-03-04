@@ -4,8 +4,9 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2015/02/26**: "PythonTeX" -- João Faria
+* **2015/03/26**: TBO
 
 ***
 # Previous meetings
+* **2015/02/26**: "PythonTeX" -- João Faria
 * **2015/01/29**: "Introduction to Programmer's Club", "Introduction to git and GitHub"
