@@ -2,4 +2,9 @@ Here you can find uploaded presentations from previous meetings
 ***
 * **2015/01/29** [Introduction to Programmer's Club](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/ProgrammersClub.pdf) and [Introduction to git and GitHub](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/Introduction-to-git-and-github.pdf)
 
-* **2015/02/26** [PythonTeX](http://www.ctan.org/pkg/pythontex)
+* **2015/02/26** [PythonTeX](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/aa.tex): Note, you need [A&A LaTeX files](http://www.aanda.org/index.php?option=com_content&task=view&id=1078&Itemid=43).  
+Compile with:  
+> pdflatex -interaction=nonstopmode aa.tex  
+> pythontex aa.tex  
+> pdflatex -interaction=nonstopmode aa.tex
+
