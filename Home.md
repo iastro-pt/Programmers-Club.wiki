@@ -4,7 +4,7 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2015/03/26**: TBO
+* **2015/03/26**: "ULME" -- Giancarlo Pace
 
 ***
 # Previous meetings
