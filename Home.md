@@ -4,7 +4,7 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2015/04/23**: TBT
+* **2015/04/30**: PyAstronomy -- Jason Neal
 
 ***
 # Previous meetings
