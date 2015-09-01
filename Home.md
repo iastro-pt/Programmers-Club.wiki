@@ -4,7 +4,7 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2015/06/25**: TBD
+* **2015/06/24**: TBD
 
 ***
 # Previous meetings
