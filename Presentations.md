@@ -13,3 +13,5 @@ Compile with:
 * **2015/04/30** [PyAstronomy](http://www.hs.uni-hamburg.de/DE/Ins/Per/Czesla/PyA/PyA/index.html)
 
 * **2015/05/28** [Modern Fortran](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/Fortran.tar.gz)
+
+* **2015/06/25** [Robust Measures of Scale](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/outliers.pdf)
