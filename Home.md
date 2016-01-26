@@ -4,10 +4,12 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2015/11/26**: TBD
+* **2016/01/28**: Introduction to lmfit -- Sérgio Sousa
+* **2016/02/25**: Regressions and data mining -- Jarle Brinchmann
 
 ***
 # Previous meetings
+* **2015/11/26**: Anaconda as a Python environment -- Daniel & João
 * **2015/10/22**: Bayesian correlation -- Pedro Figueira
 * **2015/06/25**: Outliers -- Guilherme Teixeira
 * **2015/05/28**: Fortran -- João Faria
