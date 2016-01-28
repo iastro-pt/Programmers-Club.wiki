@@ -19,3 +19,5 @@ Compile with:
 * **2015/10/22** [Bayesian correlation](https://bitbucket.org/pedrofigueira/bayesiancorrelation)
 
 * **2015/11/26** [Anaconda as a python environment](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/anaconda.pdf)
+
+* **2016/01/28** [Introduction to `lmfit`](https://github.com/sousasag/lmfit_test_examples)
