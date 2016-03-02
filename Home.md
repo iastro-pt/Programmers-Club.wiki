@@ -4,7 +4,7 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2016/02/25**: Regressions and data mining -- Jarle Brinchmann
+* **2016/03/31**: TBD  -- Pedro F.
 
 ***
 # Previous meetings
