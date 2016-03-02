@@ -8,6 +8,7 @@ Welcome to the Programmers-Club wiki!
 
 ***
 # Previous meetings
+* **2016/02/24**: Jarle Brinchmann -- Regression techniques
 * **2016/01/28**: Introduction to lmfit -- Sérgio Sousa
 * **2015/11/26**: Anaconda as a Python environment -- Daniel & João
 * **2015/10/22**: Bayesian correlation -- Pedro Figueira
