@@ -4,12 +4,13 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2016/03/31**: TBD  -- Pedro F.
+* **2016/04/28**: TBD  -- TBD
 
 ***
 # Previous meetings
+* **2016/04/01**: Astroquery: How to query with astropy? -- Pedro F. & Daniel
 * **2016/02/24**: Regression and data mining  -- Jarle Brinchmann
-* **2016/01/28**: Introduction to lmfit -- Sérgio Sousa
+* **2016/01/28**: Introduction to `lmfit` -- Sérgio Sousa
 * **2015/11/26**: Anaconda as a Python environment -- Daniel & João
 * **2015/10/22**: Bayesian correlation -- Pedro Figueira
 * **2015/06/25**: Outliers -- Guilherme Teixeira
