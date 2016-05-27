@@ -25,3 +25,5 @@ Compile with:
 * **2016/02/24** [Regressions and data mining](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations%2FRegression.pdf). The notebooks can be found [here](https://github.com/DanielAndreasen/Programmers-Club/tree/master/notebook)
 
 * **2016/04/01** [Astroquery: How to query with astropy?](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/Astroquery.pdf). The code/example can be found [here (vizier_query.py)](https://github.com/DanielAndreasen/astro_scripts).
+
+* **2016/05/27** [Joblib](https://github.com/jason-neal/PC_Joblib_parrallelization)
