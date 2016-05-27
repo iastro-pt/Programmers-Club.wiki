@@ -4,11 +4,11 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2016/04/28**: TBD  -- TBD
+* **2016/06/30**: TBD  -- TBD
 
 ***
 # Previous meetings
-* **2016/06/27**: Joblib, parallel computing  -- Jason Neal
+* **2016/05/27**: Joblib, parallel computing  -- Jason Neal
 * **2016/04/01**: Astroquery: How to query with astropy? -- Pedro F. & Daniel
 * **2016/02/24**: Regression and data mining  -- Jarle Brinchmann
 * **2016/01/28**: Introduction to `lmfit` -- Sérgio Sousa
