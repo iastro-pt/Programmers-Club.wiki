@@ -27,3 +27,6 @@ Compile with:
 * **2016/04/01** [Astroquery: How to query with astropy?](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/Astroquery.pdf). The code/example can be found [here (vizier_query.py)](https://github.com/DanielAndreasen/astro_scripts).
 
 * **2016/05/27** [Joblib](https://github.com/jason-neal/PC_Joblib_parrallelization)
+
+
+* **2016/09/29** [Zotero](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/zotero.pdf)
