@@ -4,7 +4,7 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2016/06/30**: TBD  -- TBD
+* **2016/09/29**: Zotero  -- Solène Ulmer-Moll
 
 ***
 # Previous meetings
