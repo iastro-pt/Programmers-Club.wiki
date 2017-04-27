@@ -4,10 +4,12 @@ Welcome to the Programmers-Club wiki!
 
 
 # Up comming meetings
-* **2016/09/29**: Zotero  -- Solène Ulmer-Moll
+
 
 ***
 # Previous meetings
+* **2017/04/27**: Linting, testing and CI -- Jason Neal
+* **2016/09/29**: Zotero  -- Solène Ulmer-Moll
 * **2016/05/27**: Joblib, parallel computing  -- Jason Neal
 * **2016/04/01**: Astroquery: How to query with astropy? -- Pedro F. & Daniel
 * **2016/02/24**: Regression and data mining  -- Jarle Brinchmann
