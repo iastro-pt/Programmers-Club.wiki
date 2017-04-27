@@ -28,5 +28,6 @@ Compile with:
 
 * **2016/05/27** [Joblib](https://github.com/jason-neal/PC_Joblib_parrallelization)
 
-
 * **2016/09/29** [Zotero](https://github.com/DanielAndreasen/Programmers-Club/blob/master/presentations/zotero.pdf)
+
+* **2017/04/27** [Linting, testing and CI](https://github.com/jason-neal/PC_Testing_and_CI)
