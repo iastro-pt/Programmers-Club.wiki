@@ -3,8 +3,8 @@ Welcome to the Programmers-Club wiki!
 
 
 
-# Up comming meetings
-
+# Up coming meetings
+* **2017/09/28**: mpld3 -- Daniel Andreasen
 
 ***
 # Previous meetings
