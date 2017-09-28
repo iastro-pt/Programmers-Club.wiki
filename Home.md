@@ -1,12 +1,10 @@
 Welcome to the Programmers-Club wiki!
 ***
+# Up coming meetings
 * **2017/10/26**:
 * **2017/11/XX**: Hack day??
 * **2017/11/30**:  
 * **2017/12/28**: [xmas-py](https://www.google.pt/search?q=christmas+pie&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjVx6b15MfWAhVG2RoKHdVgCGQQ_AUICigB&biw=1280&bih=614)
-
-# Up coming meetings
-* **2017/09/28**: mpld3 -- Daniel Andreasen
 
 ***
 # Previous meetings
