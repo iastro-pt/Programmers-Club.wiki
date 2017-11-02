@@ -9,7 +9,7 @@ Welcome to the Programmers-Club wiki!
 ***
 # Previous meetings
 * **2017/11/2**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
-* **2017/11/2**: Jason Neal - Using __init__.py
+* **2017/11/2**: Jason Neal - Using \_\_init\_\_.py
 * **2017/09/28**: [mpld3](https://mpld3.github.io/) -- Daniel Andreasen
 * **2017/04/27**: Linting, [testing](https://docs.pytest.org/en/latest/) and [CI](https://travis-ci.org/) -- Jason Neal
 * **2016/09/29**: [Zotero](https://www.zotero.org/)  -- Solène Ulmer-Moll
