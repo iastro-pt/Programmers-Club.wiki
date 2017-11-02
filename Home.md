@@ -1,13 +1,15 @@
 Welcome to the Programmers-Club wiki!
 ***
 # Up coming meetings
-* **2017/10/26**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
+
 * **2017/11/XX**: Hack day??
 * **2017/11/30**:  
 * **2017/12/28**: [xmas-py](https://www.google.pt/search?q=christmas+pie&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjVx6b15MfWAhVG2RoKHdVgCGQQ_AUICigB&biw=1280&bih=614)
 
 ***
 # Previous meetings
+* **2017/11/2**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
+* **2017/11/2**: Jason Neal - Using __init__.py
 * **2017/09/28**: [mpld3](https://mpld3.github.io/) -- Daniel Andreasen
 * **2017/04/27**: Linting, [testing](https://docs.pytest.org/en/latest/) and [CI](https://travis-ci.org/) -- Jason Neal
 * **2016/09/29**: [Zotero](https://www.zotero.org/)  -- Solène Ulmer-Moll
