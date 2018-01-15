@@ -1,11 +1,9 @@
 Welcome to the Programmers-Club wiki!
 ***
 # Up coming meetings
-
-* **2017/11/XX**: Hack day??
-* **2017/11/30**:  
-* **2017/12/28**: [xmas-py](https://www.google.pt/search?q=christmas+pie&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjVx6b15MfWAhVG2RoKHdVgCGQQ_AUICigB&biw=1280&bih=614)
-
+* **2018/01/XX**: 
+* **2018/02/XX**: 
+* **2018/03/XX**: 
 ***
 # Previous meetings
 * **2017/11/2**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
