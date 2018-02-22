@@ -2,11 +2,11 @@ Welcome to the Programmers-Club wiki!
 ***
 # Up coming meetings
 
-* **2018/02/29: Jorge Martins: Using CAUPs Cluster...? 
-* **2018/03/XX**: 
+* **2018/03/29: Jorge Martins: Using CAUPs Cluster...? 
+* **2018/04/XX**: 
 ***
 # Previous meetings
-* **2018/01/22**: Jose Corriea: Introduction to High Performance Computing
+* **2018/02/22**: Jose Corriea: Introduction to High Performance Computing
 * **2017/11/2**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
 * **2017/11/2**: Jason Neal - Using \_\_init\_\_.py
 * **2017/09/28**: [mpld3](https://mpld3.github.io/) -- Daniel Andreasen
