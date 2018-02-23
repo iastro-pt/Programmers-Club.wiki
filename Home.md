@@ -2,7 +2,7 @@ Welcome to the Programmers-Club wiki!
 ***
 # Up coming meetings
 
-* **2018/03/29: Jorge Martins: Using CAUPs Cluster...? 
+* **2018/03/29**: Jorge Martins: Using CAUPs Cluster...? 
 * **2018/04/XX**: 
 ***
 # Previous meetings
