@@ -6,7 +6,7 @@ Welcome to the Programmers-Club wiki!
 
 ***
 # Previous meetings
-* **2018/05/25: João Camacho and João Faria : [Maxima](http://maxima.sourceforge.net/) - a computer algebra system.
+* **2018/05/25**: João Camacho and João Faria : [Maxima](http://maxima.sourceforge.net/) - a computer algebra system.
 * **2018/02/22**: Jose Corriea: Introduction to High Performance Computing
 * **2017/11/2**: Guilherme Teixeira - [APLpy](https://aplpy.github.io/)
 * **2017/11/2**: Jason Neal - Using \_\_init\_\_.py
